@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="https://github.com/thwenangkyawtkay-ops/thwenangkyawtkay-ops/blob/main/Neon%20Python%20AI%20Cyber%20Banner%20(1).png?raw=true" width="100%" alt="Vickie's profile banner">
+  <img src="banner(1).gif" width="100%" alt="Vickie's profile banner">
 </p>
 
 
