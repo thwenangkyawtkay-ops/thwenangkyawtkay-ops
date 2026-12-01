@@ -1,0 +1,203 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1200" height="300" viewBox="0 0 1200 300">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06142e"/>
+      <stop offset="55%" stop-color="#102c65"/>
+      <stop offset="100%" stop-color="#35105f"/>
+    </linearGradient>
+
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00cfff"/>
+      <stop offset="55%" stop-color="#326bff"/>
+      <stop offset="100%" stop-color="#c04cff"/>
+    </linearGradient>
+
+    <radialGradient id="brainGlow">
+      <stop offset="0%" stop-color="#d8faff" stop-opacity=".8"/>
+      <stop offset="55%" stop-color="#398cff" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#a344ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .brain-light {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: brainPulse 6s ease-in-out infinite;
+    }
+
+    .wave-one {
+      animation: waveMove 12s ease-in-out infinite alternate;
+    }
+
+    .wave-two {
+      animation: waveMove 15s ease-in-out infinite alternate-reverse;
+    }
+
+    .particle {
+      animation: sparkle 6s ease-in-out infinite;
+    }
+
+    .circuit {
+      animation: circuitBlink 4s ease-in-out infinite;
+    }
+
+    @keyframes brainPulse {
+      0%, 100% { opacity: .65; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+
+    @keyframes waveMove {
+      0% { transform: translateX(-12px); }
+      100% { transform: translateX(12px); }
+    }
+
+    @keyframes sparkle {
+      0%, 100% { opacity: .25; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes circuitBlink {
+      0%, 100% { opacity: .3; }
+      50% { opacity: .9; }
+    }
+  </style>
+
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- Background circuit lines -->
+  <g fill="none" stroke="#168fff" stroke-width="1.5" opacity=".35">
+    <path d="M0 50 H100 L135 85 H220"/>
+    <path d="M0 105 H70 L110 145 H180"/>
+    <path d="M0 220 H130 L170 180 H235"/>
+    <path d="M1200 50 H1090 L1050 90 H970"/>
+    <path d="M1200 115 H1120 L1080 155 H1000"/>
+    <path d="M1200 230 H1080 L1040 190 H970"/>
+  </g>
+
+  <!-- Circuit lights -->
+  <g class="circuit" fill="#39cfff" filter="url(#glow)">
+    <circle cx="100" cy="50" r="4"/>
+    <circle cx="70" cy="105" r="3"/>
+    <circle cx="130" cy="220" r="4"/>
+    <circle cx="1090" cy="50" r="4"/>
+    <circle cx="1120" cy="115" r="3"/>
+    <circle cx="1080" cy="230" r="4"/>
+  </g>
+
+  <!-- Floating particles -->
+  <g fill="#68dfff" filter="url(#glow)">
+    <circle class="particle" cx="270" cy="50" r="3"/>
+    <circle class="particle" cx="380" cy="245" r="3"/>
+    <circle class="particle" cx="780" cy="40" r="3"/>
+    <circle class="particle" cx="900" cy="90" r="3"/>
+    <circle class="particle" cx="1120" cy="185" r="4"/>
+    <circle class="particle" cx="700" cy="265" r="3"/>
+  </g>
+
+  <!-- Python-inspired logo: stationary -->
+  <g transform="translate(105 105)">
+    <circle cx="55" cy="45" r="61"
+            fill="#071a3d" stroke="#159fff" stroke-width="2"/>
+    <path d="M15 5 Q15 -10 32 -10 H67 Q87 -10 87 10 V34
+             H43 Q15 34 15 15 Z"
+          fill="#238cda"/>
+    <path d="M95 65 Q95 85 75 85 H42 Q22 85 22 65 V43
+             H65 Q95 43 95 65 Z"
+          fill="#ffd34e"/>
+    <circle cx="43" cy="5" r="4" fill="white"/>
+    <circle cx="69" cy="65" r="4" fill="white"/>
+  </g>
+
+  <!-- Main text: completely stationary -->
+  <g font-family="Arial, Helvetica, sans-serif"
+     text-anchor="middle">
+
+    <text x="600" y="120"
+          font-size="51" font-weight="bold"
+          fill="#ffffff">
+      Hi There! I'm Vickie
+    </text>
+
+    <text x="600" y="160"
+          font-size="22" font-weight="bold"
+          fill="#bce5ff">
+      AI/ML Student | Python Developer | Computer Vision
+    </text>
+
+    <path d="M390 190 H810"
+          stroke="url(#wave)" stroke-width="2"/>
+
+    <text x="600" y="230"
+          font-size="19" letter-spacing="4"
+          fill="#d8c9ff">
+      DREAM • CODE • INNOVATE
+    </text>
+  </g>
+
+  <!-- Neural network brain -->
+  <g transform="translate(1000 145)">
+
+    <circle class="brain-light" cx="0" cy="0" r="82"
+            fill="url(#brainGlow)"/>
+
+    <g class="brain-light"
+       fill="none" stroke="url(#wave)"
+       stroke-width="2.5" filter="url(#glow)">
+
+      <path d="M0 -65
+        C-35 -85 -70 -55 -62 -20
+        C-88 5 -65 50 -25 50
+        C-5 78 25 55 25 35
+        C65 35 78 0 55 -25
+        C65 -65 25 -85 0 -65 Z"/>
+
+      <path d="M0 -65 V55
+        M-35 -42 L0 -20 L35 -42
+        M-62 -20 L-25 0 L0 -20
+        L30 5 L55 -25
+        M-45 35 L-10 25 L25 35"/>
+
+      <g fill="#64dfff">
+        <circle cx="0" cy="-65" r="4"/>
+        <circle cx="-35" cy="-42" r="4"/>
+        <circle cx="35" cy="-42" r="4"/>
+        <circle cx="-62" cy="-20" r="4"/>
+        <circle cx="55" cy="-25" r="4"/>
+        <circle cx="-45" cy="35" r="4"/>
+        <circle cx="25" cy="35" r="4"/>
+        <circle cx="0" cy="55" r="4"/>
+        <circle cx="0" cy="-20" r="4"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Moving light waves -->
+  <g fill="none" stroke="url(#wave)"
+     stroke-width="4" filter="url(#glow)">
+
+    <path class="wave-one"
+          d="M-20 255 C150 190 250 300 420 245
+             S700 205 850 250 S1080 300 1220 225"
+          opacity=".8"/>
+
+    <path class="wave-two"
+          d="M-20 270 C160 225 250 295 440 260
+             S720 220 880 270 S1080 280 1220 245"
+          opacity=".55"/>
+  </g>
+
+</svg>
