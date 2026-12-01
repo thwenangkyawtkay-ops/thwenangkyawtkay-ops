@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="banner(1).gif" width="100%" alt="Vickie's profile banner">
+  <img src="https://github.com/thwenangkyawtkay-ops/thwenangkyawtkay-ops/blob/main/banner%20(1).gif?raw=true" width="100%" alt="Vickie's profile banner">
 </p>
 
 
