@@ -87,27 +87,11 @@ An AI-powered parking management project using computer vision and deep learning
 
 ---
 
-## 📊 GitHub Statistics
 
-<p align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thwenangkyawtkay-ops&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thwenangkyawtkay-ops&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=thwenangkyawtkay-ops&theme=tokyonight&hide_border=true)
-
-</p>
 
 ---
 
-## 🏆 GitHub Trophies
 
-<p align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=thwenangkyawtkay-ops&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
-
-</p>
 
 ---
 
