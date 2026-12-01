@@ -1,67 +1,149 @@
-## 
-# Hi there! 👋 I'm Vickie
+<!-- ===== HEADER ===== -->
 
-### 🤖 AI/ML Student | Python Developer | Computer Vision Enthusiast
+<div align="center">
 
-Welcome to my GitHub profile!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hi%20There!%20I'm%20Vickie%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Student%20%7C%20Python%20Developer%20%7C%20Computer%20Vision&descAlignY=60&descSize=16" width="100%" />
 
-I'm a student passionate about Artificial Intelligence, Machine Learning, and Computer Vision. I enjoy learning new technologies and developing practical projects to improve my programming and problem-solving skills.
+<a href="https://github.com/thwenangkyawtkay-ops">
+  <img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://github.com/thwenangkyawtkay-ops?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-2ea44f?style=for-the-badge&logo=github" />
+</a>
 
-### 👩‍💻 About Me
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+Hello! I'm **Vickie**, a student interested in Artificial Intelligence, Machine Learning, and Computer Vision.
 
 - 🐍 Learning and developing with Python
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 👁️ Interested in Computer Vision and Deep Learning
-- 🚗 Currently developing a **Myanmar Smart Car Parking Management System**
+- 🤖 Exploring Machine Learning and Deep Learning
+- 👁️ Interested in Computer Vision and Object Detection
+- 🚗 Building a Myanmar Smart Car Parking Management System
 - 🎯 Working towards becoming an AI Engineer
+- 🌱 Always learning and exploring new technologies
 
-### 🛠️ Technologies & Tools
+---
 
-- **Programming:** Python
-- **AI & Computer Vision:** YOLO, Object Detection, Image Segmentation, OCR
-- **Libraries:** OpenCV, PyTorch, NumPy
-- **Desktop Development:** PySide6
-- **Database:** SQLite
-- **Tools & Platforms:** GitHub, Kaggle, Google Colab, CVAT
+## 🛠️ Tech Stack
 
-### 🚗 Featured Project
+<div align="center">
 
-**Myanmar Smart Car Parking Management System**
+### Programming Language
 
-An AI-powered parking management project that explores computer vision for parking-space monitoring and vehicle management.
+<img src="https://skillicons.dev/icons?i=python" height="50" />
 
-Key features:
-- Parking-space detection and occupancy monitoring
-- Vehicle license plate detection and recognition
-- Entry and exit management
-- Parking duration and fee calculation
-- Payment status and receipt generation
-- Parking history management
+### AI & Computer Vision
 
-*Project status: Under development.*
+<img src="https://img.shields.io/badge/YOLO-Object%20Detection-111F68?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Computer%20Vision-Image%20Processing-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/OCR-Text%20Recognition-orange?style=for-the-badge" />
+<img src="https://skillicons.dev/icons?i=pytorch,opencv" />
 
-### 🌱 Currently Learning
+### Libraries & Development
+
+<img src="https://skillicons.dev/icons?i=python,sqlite,git,github" />
+
+<img src="https://img.shields.io/badge/PySide6-Desktop%20Development-41CD52?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=for-the-badge&logo=numpy" />
+<img src="https://img.shields.io/badge/Ultralytics-YOLO-111F68?style=for-the-badge" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=vscode,anaconda" />
+
+<img src="https://img.shields.io/badge/Kaggle-GPU%20Computing-20BEFF?style=for-the-badge&logo=kaggle" />
+<img src="https://img.shields.io/badge/CVAT-Image%20Annotation-5B4BDB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Google%20Colab-Cloud%20Development-F9AB00?style=for-the-badge&logo=googlecolab" />
+
+</div>
+
+---
+
+## 🚗 Featured Project
+
+<div align="center">
+
+### Myanmar Smart Car Parking Management System
+
+<img src="https://img.shields.io/badge/Project-In%20Development-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Domain-Artificial%20Intelligence-blue?style=for-the-badge" />
+
+</div>
+
+An AI-powered parking management project using computer vision and deep learning.
+
+**Main Features:**
+
+- 🅿️ Parking-space occupancy detection and segmentation
+- 🚘 Vehicle license plate detection and recognition
+- 🚦 Entry and exit management
+- ⏱️ Parking duration and fee calculation
+- 💳 Payment status and receipt generation
+- 📋 Parking history management
+
+**Technologies:** Python, YOLO, OpenCV, FastPlateOCR, PySide6, SQLite, and Kaggle GPU.
+
+*The project is currently under development.*
+
+---
+
+## 📚 Currently Learning
 
 - Python Programming
 - Machine Learning
 - Deep Learning
 - Computer Vision
+- YOLO and Image Segmentation
 - AI Model Development
 
-### 📫 Thanks for Visiting!
+---
 
-I'm always learning, experimenting, and improving my skills. Feel free to explore my repositories!
-<!--
-**thwenangkyawtkay-ops/thwenangkyawtkay-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📊 GitHub Statistics
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=thwenangkyawtkay-ops&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thwenangkyawtkay-ops&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=thwenangkyawtkay-ops&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=thwenangkyawtkay-ops&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/thwenangkyawtkay-ops">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ "Learning today, building tomorrow." ✨
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+
+</div>
