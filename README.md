@@ -2,8 +2,9 @@
 
 
 <p align="center">
-  <img src="./banner(1).gif" width="100%" alt="Vickie's AI banner">
+  <img src="https://raw.githubusercontent.com/thwenangkyawtkay-ops/thwenangkyawtkay-ops/main/banner%20(1).gif" width="100%" alt="Vickie's animated AI banner">
 </p>
+
 
 ---
 
