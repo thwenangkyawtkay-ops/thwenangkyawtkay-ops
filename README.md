@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="./banner.gif" width="100%" alt="Vickie's AI banner">
+  <img src="./banner(1).gif" width="100%" alt="Vickie's AI banner">
 </p>
 
 ---
