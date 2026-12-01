@@ -2,10 +2,7 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hi%20There!%20I'm%20Vickie%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Student%20%7C%20Python%20Developer%20%7C%20Computer%20Vision&descAlignY=60&descSize=16)
 
 <p align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github)](https://github.com/thwenangkyawtkay-ops)
-[![Repositories](https://img.shields.io/badge/Explore-My%20Repositories-2ea44f?style=for-the-badge&logo=github)](https://github.com/thwenangkyawtkay-ops?tab=repositories)
-
+  <img src="./banner.svg" width="100%" alt="Vickie's AI banner">
 </p>
 
 ---
